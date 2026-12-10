@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JAMB+ Dashboard</title><link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-shell">
+    <header class="dashboard-header">
+      <div class="container dashboard-nav">
+        <a class="brand" href="index.html"><span class="brand-mark">J+</span><span>JAMB<span class="brand-accent">+</span></span></a>
+        <div class="dashboard-actions"><span class="plan-badge" id="plan-badge">Free plan</span><button class="button button-small button-outline" id="logout-button" type="button">Log out</button></div>
+      </div>
+    </header>
+    <div class="dashboard-layout">
+      <aside class="sidebar">
+        <a class="active" href="#progress">▦ Overview</a><a href="#videos">▶ Videos</a><a href="#pdfs">▤ Past Questions</a><a href="#cbt">⌨ CBT Practice</a><a href="#teachers">◉ Teachers</a><a href="#textbooks">▣ Textbooks</a>
+      </aside>
+      <main class="dashboard-main">
+        <h1 id="welcome-title">Welcome back</h1>
+        <div class="dashboard-grid">
+          <section class="card progress-card-large" id="progress"><h3>My Progress</h3><div class="progress-donut"><div><strong>68%</strong><span>24/30 topics</span></div></div></section>
+          <section class="card quick-card"><h3>Continue studying</h3><div class="quick-grid"><a class="quick-link" href="#videos"><span>▶</span>Videos</a><a class="quick-link" href="#pdfs"><span>PDF</span>Past Qs</a><a class="quick-link" href="#cbt"><span>⌨</span>CBT</a><a class="quick-link" href="#teachers"><span>◉</span>Teachers</a></div></section>
+
+          <section class="card quiz-launch" id="cbt"><div class="quiz-launch-inner"><div><span class="section-kicker">Free assessment</span><h3>Demo Quiz</h3><p>8 JAMB-style questions · 8 minutes · 2 per subject</p></div><button class="button button-primary" id="start-quiz" type="button">Start Demo Quiz →</button></div></section>
+
+          <section class="card dashboard-section" id="quiz-section" hidden>
+            <div class="quiz-shell">
+              <div class="quiz-head"><strong id="quiz-counter">Question 1 of 8</strong><strong id="quiz-timer">08:00</strong></div>
+              <div class="quiz-progress"><span id="quiz-progress"></span></div>
+              <h3 id="quiz-question"></h3><div id="quiz-options"></div>
+              <div class="quiz-actions"><button class="button button-primary" id="quiz-next" type="button">Next question</button></div>
+            </div>
+          </section>
+
+          <section class="card dashboard-section" id="results-section" hidden><span class="section-kicker">Personalised results</span><h3>Your AI Study Plan</h3><p id="results-score"></p><div class="results-grid" id="results-grid"></div><button class="button button-primary" id="results-subscribe" data-checkout type="button">Subscribe for ₦2,000 to unlock full CBT</button></section>
+
+          <section class="card dashboard-section" id="videos">
+            <h3>Videos</h3><div class="locked-banner" id="video-lock">Free preview: 1 video unlocked. Subscribe to unlock all 8 videos.</div>
+            <div class="video-grid" id="video-grid"></div>
+          </section>
+
+          <section class="card dashboard-section" id="pdfs"><h3>Past Questions PDFs</h3><div class="locked-banner" id="pdf-lock">PDF downloads are locked. Subscribe for full access.</div><div class="pdf-grid">
+            <article class="pdf-card locked-pdf"><h4>English 2024</h4><p>Past Questions</p><a class="button button-outline pdf-download" href="pdfs/english-2024.pdf" download>Download PDF</a></article>
+            <article class="pdf-card locked-pdf"><h4>Mathematics 2024</h4><p>Past Questions</p><a class="button button-outline pdf-download" href="pdfs/maths-2024.pdf" download>Download PDF</a></article>
+            <article class="pdf-card locked-pdf"><h4>Chemistry 2024</h4><p>Past Questions</p><a class="button button-outline pdf-download" href="pdfs/chemistry-2024.pdf" download>Download PDF</a></article>
+            <article class="pdf-card locked-pdf"><h4>Biology 2024</h4><p>Past Questions</p><a class="button button-outline pdf-download" href="pdfs/biology-2024.pdf" download>Download PDF</a></article>
+          </div></section>
+
+          <section class="card dashboard-section" id="cbt-full"><h3>Full CBT Practice</h3><div class="locked-banner" id="cbt-lock">Full timed CBT exams are available after subscription.</div></section>
+
+          <section class="card dashboard-section" id="teachers"><h3>Teachers</h3><div class="teacher-grid">
+            <article class="teacher-card"><div class="teacher-photo">ET</div><h4>English Teacher</h4><p>Comprehension & use of English</p><a class="button button-primary" target="_blank" href="https://wa.me/2348000000001?text=Hello%20English%20Teacher">WhatsApp Teacher</a></article>
+            <article class="teacher-card"><div class="teacher-photo">MT</div><h4>Maths Teacher</h4><p>Algebra & quantitative reasoning</p><a class="button button-primary" target="_blank" href="https://wa.me/2348000000002?text=Hello%20Maths%20Teacher">WhatsApp Teacher</a></article>
+            <article class="teacher-card"><div class="teacher-photo">ST</div><h4>Science Teacher</h4><p>Chemistry & biology</p><a class="button button-primary" target="_blank" href="https://wa.me/2348000000003?text=Hello%20Science%20Teacher">WhatsApp Teacher</a></article>
+          </div></section>
+
+          <section class="card dashboard-section" id="textbooks"><h3>Recommended Textbooks</h3><div class="textbook-grid">
+            <article class="textbook-card"><h4>New General English</h4><p>Strengthen grammar, comprehension and vocabulary.</p></article>
+            <article class="textbook-card"><h4>New General Mathematics</h4><p>Build confidence across JAMB maths topics.</p></article>
+            <article class="textbook-card"><h4>New School Chemistry</h4><p>Understand concepts and master calculations.</p></article>
+            <article class="textbook-card"><h4>Modern Biology</h4><p>Review diagrams, processes and key definitions.</p></article>
+          </div></section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
